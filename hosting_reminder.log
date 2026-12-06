@@ -61,3 +61,11 @@
 2026-12-05 18:13:22,019 - INFO - logging in using static token
 2026-12-05 18:13:22,713 - INFO - Shard ID None has connected to Gateway (Session ID: 959c1c3073f4c92b46a2c77f4c334e62).
 2026-12-05 18:13:25,686 - INFO - Email sent successfully! to Avafay
+2026-12-06 18:13:23,892 - INFO - Starting hosting open hours reminder script
+2026-12-06 18:13:23,903 - INFO - Searching for open hours host
+2026-12-06 18:13:24,281 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-12-06 18:13:24,281 - WARNING - davey is not installed, voice will NOT be supported
+2026-12-06 18:13:24,281 - INFO - logging in using static token
+2026-12-06 18:13:27,215 - INFO - Contact not found, sending discord message to 1018394203904020540
+2026-12-06 18:13:27,216 - INFO - logging in using static token
+2026-12-06 18:13:28,080 - INFO - Shard ID None has connected to Gateway (Session ID: cbf9fa49805b0ff8085d171fe6633368).
