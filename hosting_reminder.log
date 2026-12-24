@@ -139,3 +139,9 @@
 2026-12-22 22:03:32,296 - INFO - logging in using static token
 2026-12-22 22:03:32,814 - INFO - Shard ID None has connected to Gateway (Session ID: a5240f8384186b9de9bec401b028113a).
 2026-12-22 22:03:35,650 - INFO - Email sent successfully! to Nicki
+2026-12-24 22:03:24,729 - INFO - Starting hosting open hours reminder script
+2026-12-24 22:03:24,735 - INFO - Searching for open hours host
+2026-12-24 22:03:25,244 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-12-24 22:03:25,244 - WARNING - davey is not installed, voice will NOT be supported
+2026-12-24 22:03:25,244 - INFO - logging in using static token
+2026-12-24 22:03:26,563 - INFO - Shard ID None has connected to Gateway (Session ID: a3daebf08347d8b4c611ef5f6584cb35).
